@@ -1,0 +1,11 @@
+venv/
+.env
+*.db
+__pycache__/
+*.pyc
+.pytest_cache/
+data/embeddings_cache.json
+setup.py
+upgrade.py
+upgradr.py
+start_carepulse.bat
